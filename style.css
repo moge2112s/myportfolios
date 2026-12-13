@@ -1,0 +1,33 @@
+
+.home {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 5%;
+    gap: 25px;
+}
+
+.home-image img {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #00aaff;
+    box-shadow: 0 0 30px #00aaff66;
+}
+
+.home-content h1 span {
+    color: #00aaff;
+}
+
+.home-content p {
+    max-width: 650px;
+    margin: auto;
+}
+
+.buttons {
+    justify-content: center;
+}
