@@ -1,0 +1,19 @@
+{
+  "name": "Moges Fkadu | Portfolio",
+  "short_name": "Moges Portfolio",
+  "description": "Portfolio of Moges Fkadu, Information Systems student at the University of Gondar.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b2c6b",
+  "theme_color": "#0b2c6b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
