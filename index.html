@@ -151,6 +151,10 @@
       * { transition: none !important; }
     }
   </style>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#0b2c6b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 
 <body>
@@ -310,6 +314,16 @@
 
     // Footer year
     document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script>
+    // Register the service worker so this portfolio can be installed as a PWA.
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+          .then(() => console.log("Moges Portfolio PWA is ready."))
+          .catch(error => console.error("PWA registration failed:", error));
+      });
+    }
   </script>
 </body>
 </html>
